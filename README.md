@@ -1,13 +1,15 @@
-# Hi! This is **SuXYIO** (_SueXY_ for short).
+# Hi! This is **SuXYIO**
+
+_SueXY_ for short.
 
 Yes, I love programming and all. No, I'm not good at it.
 
 ## Who
 
 - A **student** from **China** :cn:
-- A programming **Noob** but **lover** :computer:
+- A programming **beginner** but **lover** :computer:
 
-Find **me** and my **social accounts** at [SuXYIO's Site](https://suxyio.github.io)
+Find **me** and my **social accounts** at [my links site](https://suxyio.github.io)
 
 You're the
 ![VisitorCount](https://count.getloli.com/get/@:SuXYIO?theme=rule34)
@@ -15,30 +17,28 @@ th **visitor**!
 
 ## My Stats
 
-![SuXYIO's GitHub stats](https://github-readme-stats.vercel.app/api?username=SuXYIO&show_icons=true&theme=transparent)
+![SuXYIO's GitHub stats](https://github-readme-stats.vercel.app/api?username=SuXYIO&show_icons=true&theme=gruvbox)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SuXYIO&theme=transparent&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SuXYIO&theme=gruvbox&layout=compact)
 
 ## My Skills
 
-### :fire:Productivity langs
+I'm mainly interested in systems programming, and love to learn by building my own stuff
+(even if they are mostly useless, feel free to check out my 0 star repos!).
 
-![Langs](https://skillicons.dev/icons?i=py,c&theme=dark)
+### :fire:Languages & Tools
 
-### :toolbox:Productivity tools
+![Langs](https://skillicons.dev/icons?i=c,go,py)
 
-![Tools](https://skillicons.dev/icons?i=neovim,git,bash,md,debian&theme=dark)
+![Tools](https://skillicons.dev/icons?i=neovim,debian,bash)
 
-### :school:Learning langs
+### :school:Learning
 
-![Langs](https://skillicons.dev/icons?i=go,arduino&theme=dark)
+![Langs](https://skillicons.dev/icons?i=rust,arduino)
 
-### :wrench:Learning tools
-
-![Langs](https://skillicons.dev/icons?i=latex,windows&theme=dark)
-
-> Note: I came up with my name myself, I'm not related to website _suxy.io_ or whatever that is. Not really wealthy enough to get my own domain.
+> Note: I came up with my name myself, I'm not related to website _suxy.io_ or whatever that is.
+> Not really wealthy enough to get my own domain.
 
 ## And of course the important stuff
 
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=random)
+![Jokes Card](https://readme-jokes.vercel.app/api?theme=gruvbox)
