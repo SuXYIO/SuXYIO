@@ -17,9 +17,9 @@ th **visitor**!
 
 ## My Stats
 
-![SuXYIO's GitHub stats](https://github-readme-stats.vercel.app/api?username=SuXYIO&show_icons=true&theme=gruvbox)
+![SuXYIO's GitHub stats](https://github-stats-extended.vercel.app/api?username=SuXYIO&show_icons=true&theme=gruvbox)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SuXYIO&theme=gruvbox&layout=compact)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=SuXYIO&theme=gruvbox&layout=compact)
 
 ## My Skills
 
