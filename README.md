@@ -1,5 +1,10 @@
 # Hi! This is **SuXYIO**
 
+> [!WARNING]
+> This is my old profile and account and **might be outdated**.
+> I have moved to **Codeberg** and further development will be made there only.
+> See newest at [SuXYIO - Codeberg](https://codeberg.org/suxyio).
+
 _SueXY_ for short.
 
 Yes, I love programming and all. No, I'm not good at it.
