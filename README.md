@@ -3,7 +3,7 @@
 > [!WARNING]
 > This is my old profile and account and **might be outdated**.
 > I have moved to **Codeberg** and further development will be made there only.
-> See newest at [SuXYIO - Codeberg](https://codeberg.org/suxyio).
+> See latest at [SuXYIO - Codeberg](https://codeberg.org/suxyio).
 
 _SueXY_ for short.
 
@@ -15,10 +15,6 @@ Yes, I love programming and all. No, I'm not good at it.
 - A programming **beginner** but **lover** :computer:
 
 Find **me** and my **social accounts** at [my links site](https://suxyio.github.io)
-
-You're the
-![VisitorCount](https://count.getloli.com/get/@:SuXYIO?theme=rule34)
-th **visitor**!
 
 ## My Stats
 
@@ -46,16 +42,16 @@ I'm mainly interested in systems programming, and love to learn by building my o
 
 > [!NOTE]
 > **What's with the "_Now moved to Codeberg_" thingy?**
-> 
-> My [Codeberg account](https://codeberg.org/suxyio) was created on *Jul 5, 2026*,
+>
+> My [Codeberg account](https://codeberg.org/suxyio) was created on _Jul 5, 2026_,
 > which is migrated from this GitHub account
-> 
+>
 > Later work will probably be done **there** (for obvious reasons. Hint: _copilot_), but there are some stuff I can't migrate for now,
 > e.g. [my website](https://suxyio.github.io), which, though rough, can't migrate easily (I used pure markdown),
 > and also [the UwaEng organization](https://github.com/UwaEng), which still needs consideration.
 >
 > Still, finding me on Codeberg will be highly appreciated.
-> 
+>
 > Don't worry, the GitHub account will ultimately be reserved,
 > though half-dead (unless Microsoft really pisses me off),
 > some of my older project is there and I don't wanna move it, it'll keep my past.
